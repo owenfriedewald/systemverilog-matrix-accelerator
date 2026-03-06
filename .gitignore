@@ -1,0 +1,12 @@
+# Build outputs
+build/
+
+# Icarus/Verilog artifacts
+simv
+simv*
+*.vvp
+*.vcd
+*.fst
+
+# macOS
+.DS_Store
