@@ -33,6 +33,9 @@ module tb_matrix_mul_accel;
     always #5 clk = ~clk;
 
     initial begin
+        $dumpfile("build/tb_matrix_mul_accel.vcd");
+        $dumpvars(0, tb_matrix_mul_accel);
+
         clk   = 1'b0;
         rst_n = 1'b0;
         start = 1'b0;
